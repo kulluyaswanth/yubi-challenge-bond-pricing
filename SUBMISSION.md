@@ -1,7 +1,7 @@
 # Problem 1 - High-Precision Bond Pricing Engine
 **Candidate Name:** [Kullu Yaswanth Kumar]
 **Institution & Roll Identifier:** [VIT-AP University | 23BCE9429]
-**GitHub Repository Link:** [https://github.com/kulluyaswanth/yubi-challenge-bond-pricing.git]
+**GitHub Repository Link:** [https://github.com/kulluyaswanth/yubi-challenge-bond-pricing]
 **Target Commit Hash:** [ef04b59]
 
 ## 1. Problem Definition
