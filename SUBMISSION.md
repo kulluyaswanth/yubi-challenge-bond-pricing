@@ -1,8 +1,11 @@
 # Problem 1 - High-Precision Bond Pricing Engine
 **Candidate Name:** Kullu Yaswanth Kumar
+
 **Institution & Roll Identifier:** VIT-AP University | 23BCE9429
+
 **GitHub Repository Link:** https://github.com/kulluyaswanth/yubi-challenge-bond-pricing
-**Target Commit Hash:** [ef04b59]
+
+**Target Commit Hash:** ef04b59
 
 ## 1. Problem Definition
 Price fixed-rate and zero-coupon bonds deterministically and at high throughput from market data (quoted yield, clean price, or curve z-spread), honouring term-sheet conventions (day counts, frequency, stubs, month-end, business-day adjustment), and report risk plus price sensitivity: yield elasticity and demand elasticity.
